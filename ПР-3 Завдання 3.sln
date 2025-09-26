@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "ПР-3 Завдання 3", "ПР-3 Завдання 3\ПР-3 Завдання 3.pyproj", "{A2FC7328-66B4-45E5-AEF1-8FB19B819DBD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A2FC7328-66B4-45E5-AEF1-8FB19B819DBD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A2FC7328-66B4-45E5-AEF1-8FB19B819DBD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {88C9258A-06D8-4FF3-9473-2D2A56DDA3CB}
+	EndGlobalSection
+EndGlobal
